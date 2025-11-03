@@ -1,0 +1,1 @@
+aarch64-none-linux-gnu-gcc -march=armv9-a+sme test.c sme_float.S -static -o test_sme_static2
